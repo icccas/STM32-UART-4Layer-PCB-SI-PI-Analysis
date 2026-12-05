@@ -10,7 +10,7 @@ Design of a 4-layer printed circuit board featuring an **STM32F042** microcontro
 * **4-Layer Stackup:** Dedicated internal ground (GND) and power planes for controlled impedance and low-inductance return paths.
 * **Impedance Matching:** UART TX/RX traces routed for 50 Ω characteristic impedance with proper via stitching.
 * **Power Delivery:** 24 V input stepped down to 3.3 V via MIC4680 buck regulator with localized decoupling network.
-
+* **Design Scope Note:** As this was an academic project focused specifically on UART signal integrity and PDN simulation, the schematic was intentionally kept minimal—omitting auxiliary circuits such as programming/debug headers (SWD/JTAG) and an external crystal oscillator.
 ### Schematic & PCB Layout
 ![Schematic](Hardware/schematic.png)
 ![PCB Layout](Hardware/pcb.png)
