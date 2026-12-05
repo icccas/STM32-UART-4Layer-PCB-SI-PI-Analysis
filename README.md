@@ -27,11 +27,11 @@ Key simulation results evaluating the Power Delivery Network (PDN) and high-spee
 #### DC IR Drop & Current Density
 ![GND Plane Voltage](simulations/dc_voltage_gnd_plane.png)
 ![3.3V Power Plane Voltage](simulations/dc_voltage_pwr_plane.png)
-![GND Plane Current Density](simulations/dc_current_density_gnd.jpg)
+![GND Plane Current Density](simulations/dc_current_density_gnd.png)
 
 #### PDN Impedance (Without vs. With Decoupling)
-![PDN Impedance Without Decoupling](simulations/pdn_impedance_no_decoupling cond.png)
-![PDN Impedance With Decoupling](simulations/pdn_impedance_with_decoupling cond.png)
+![PDN Impedance Without Decoupling](simulations/pdn_impedance_without_decoupling%20cond.png)
+![PDN Impedance With Decoupling](simulations/pdn_impedance_with_decoupling%20cond.png)
 
 #### TDR & Eye Diagram
 ![TDR UART Pin 17](simulations/tdr_uart_pin17.png)
